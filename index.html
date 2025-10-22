@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Youtube Downloader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">▶</div>
+      <div>
+        <h1>Youtube Downloader</h1>
+        <p class="subtitle">Search · Play · Save</p>
+      </div>
+    </div>
+
+    <nav class="top-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="player.html">Player</a>
+      <a href="downloads.html">Downloads</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Find YouTube videos instantly</h2>
+      <p class="lead">Paste a YouTube link or search by title/keyword (e.g. "Squid Game", "Darjeeling")</p>
+
+      <div class="search-row">
+        <input id="searchInput" type="text" placeholder="Search keyword or paste YouTube URL..." />
+        <button id="searchBtn" class="btn primary">Search</button>
+      </div>
+
+      <div class="quick-hints">
+        <button class="chip">Squid Game</button>
+        <button class="chip">Darjeeling</button>
+        <button class="chip">Music</button>
+        <button class="chip">JavaScript tutorial</button>
+      </div>
+    </section>
+
+    <section id="resultsContainer" class="results">
+      <p class="hint">Search results will appear here.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 Built by Anurag Satapathy</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

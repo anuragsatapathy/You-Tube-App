@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Youtube Downloader</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">▶</div>
+      <div>
+        <h1>Youtube Downloader</h1>
+        <p class="subtitle">Now Playing</p>
+      </div>
+    </div>
+    <nav class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="player.html" class="active">Player</a>
+      <a href="downloads.html">Downloads</a>
+    </nav>
+  </header>
+
+  <main class="container player-page">
+    <div id="playerCard" class="player-card">
+      <div id="videoPlayer" class="video-frame">
+      </div>
+
+      <div class="player-controls">
+        <div class="video-info">
+          <h3 id="videoTitle">No video selected</h3>
+          <p id="videoMeta" class="muted"></p>
+        </div>
+        <div class="actions">
+          <button id="openOnYT" class="btn open-yt">Open on YouTube</button>
+          <button id="downloadBtn" class="btn primary">Add to Downloads</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 Built by Anurag Satapathy</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
